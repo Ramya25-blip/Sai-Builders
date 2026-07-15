@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sai Builders Sirkali - Leading construction company in Sirkali, Tamilnadu. House construction at Rs.2400/sq.ft, plan approval, government sites, JCB at Rs.1200/hr, RMC M25 Rs.7000/m³ & water tanker Rs.6000/day. Call 9842314242!">
+    <meta name="keywords" content="Sai Builders Sirkali, Sai Builders Sirkazhi, house construction Sirkali, building contractors Sirkali, house plan approval Sirkali, JCB works Sirkali, JCB Rs.1200 per hour Sirkali, water tanker service Sirkali, water tanker Rs.6000 per day Sirkali, ready mix concrete Sirkali, RMC M25 price Sirkali, M25 concrete Rs.7000 per m3, M20 concrete Rs.6000 per m3, M30 concrete Rs.8000 per m3, ready mix concrete Tamilnadu, construction company Sirkali, home builders Sirkali Tamilnadu, government house construction Sirkali, house construction Rs.2400 per sqft Sirkali, building plan approval Nagapattinam district, JCB rental Sirkali, water tanker lorry Sirkali, residential construction Sirkali, best construction company in Sirkali, concrete supply Sirkali, Thenpathy Sirkali construction">
+    <meta name="robots" content="index, follow">
+    <meta name="geo.region" content="IN-TN">
+    <meta name="geo.placename" content="Sirkali">
+    <meta name="language" content="English">
+    <meta name="author" content="Sai Builders Sirkali">
+    <meta property="og:title" content="Sai Builders Sirkali | House Construction Rs.2400/sq.ft, JCB Rs.1200/hr, RMC M25 Rs.7000/m³">
+    <meta property="og:description" content="Top construction company in Sirkali, Tamilnadu. House construction at Rs.2400/sq.ft, plan approval, JCB Rs.1200/hr, water tanker Rs.6000/day & RMC supply. Call 9842314242.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:image" content="https://i.ibb.co/DgVvdRGZ/Chat-GPT-Image-Jul-15-2026-03-38-47-PM.png">
+    <title>Sai Builders Sirkali | House Construction Rs.2400/sq.ft, JCB, RMC M25 Rs.7000/m³ | Tamilnadu</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Sai Builders",
+      "description": "Construction company in Sirkali offering house construction at Rs.2400/sq.ft, plan approval, government site construction, JCB works at Rs.1200/hr, water tanker service at Rs.6000/day and Ready Mix Concrete supply",
+      "image": "https://i.ibb.co/DgVvdRGZ/Chat-GPT-Image-Jul-15-2026-03-38-47-PM.png",
+      "telephone": ["+91-9842314242", "+91-9942427999"],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "R.Thanaraj, Near NGO, Main Road, Thenpathy",
+        "addressLocality": "Sirkali",
+        "addressRegion": "Tamilnadu",
+        "postalCode": "609110",
+        "addressCountry": "IN"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": "11.2365", "longitude": "79.7398" },
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "06:00", "closes": "20:00"
+      },
+      "areaServed": ["Sirkali","Sirkazhi","Mayiladuthurai","Nagapattinam","Chidambaram","Kumbakonam","Tharangambadi","Vaitheeswarankoil","Kollidam"],
+      "serviceType": ["House Construction","Building Plan Approval","Government Site Construction","JCB Works","Water Tanker Service","Ready Mix Concrete Supply"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Ready Mix Concrete",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "M20 Grade Ready Mix Concrete" }, "price": "6000", "priceCurrency": "INR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "M25 Grade Ready Mix Concrete" }, "price": "7000", "priceCurrency": "INR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "M30 Grade Ready Mix Concrete" }, "price": "8000", "priceCurrency": "INR" }
+        ]
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What is the cost of house construction per sq.ft in Sirkali?", "acceptedAnswer": { "@type": "Answer", "text": "House construction cost in Sirkali is Rs.2,400 per sq.ft for standard construction by Sai Builders. This includes quality materials, labor, and basic finishes. Contact Sai Builders at 9842314242 for a free detailed estimate." } },
+        { "@type": "Question", "name": "What is the price of M25 Ready Mix Concrete in Sirkali?", "acceptedAnswer": { "@type": "Answer", "text": "M25 grade Ready Mix Concrete (RMC) is available at Rs.7,000 per cubic meter from Sai Builders in Sirkali. M20 is Rs.6,000/m³ and M30 is Rs.8,000/m³. This includes delivery to your construction site within Sirkali town. Contact 9842314242 for orders." } },
+        { "@type": "Question", "name": "What is the JCB rental rate in Sirkali?", "acceptedAnswer": { "@type": "Answer", "text": "JCB rental rate in Sirkali is Rs.1,200 per hour from Sai Builders. Full day rates are also available. Contact 9842314242 for current availability and booking." } },
+        { "@type": "Question", "name": "What is the water tanker charge in Sirkali?", "acceptedAnswer": { "@type": "Answer", "text": "Water tanker lorry service in Sirkali is available at Rs.6,000 per day from Sai Builders. Suitable for construction sites and other bulk water needs. Contact 9842314242 for booking." } },
+        { "@type": "Question", "name": "How to get house plan approval in Sirkali?", "acceptedAnswer": { "@type": "Answer", "text": "Sai Builders handles complete plan approval process in Sirkali through the local panchayat/municipality. We prepare the drawing, submit applications, and follow up until approval is obtained." } },
+        { "@type": "Question", "name": "Does Sai Builders construct government approved houses?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, Sai Builders specializes in government site construction including PMAY houses, panchayat approved constructions, and other government scheme buildings in Sirkali and surrounding areas." } },
+        { "@type": "Question", "name": "What grades of Ready Mix Concrete are available in Sirkali?", "acceptedAnswer": { "@type": "Answer", "text": "Sai Builders supplies M20 at Rs.6,000/m³, M25 at Rs.7,000/m³, and M30 at Rs.8,000/m³ in Sirkali. M25 is the most popular grade for house construction, slabs, columns, and beams." } }
+      ]
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { 'inter': ['Inter', 'sans-serif'] },
+                    colors: {
+                        brand: { 50:'#fff7ed',100:'#ffedd5',200:'#fed7aa',300:'#fdba74',400:'#fb923c',500:'#f97316',600:'#ea580c',700:'#c2410c',800:'#9a3412',900:'#7c2d12' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        *{font-family:'Inter',sans-serif}html{scroll-behavior:smooth}
+        @keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+        .animate-fade-in-up{animation:fadeInUp .8s cubic-bezier(.16,1,.3,1) forwards;opacity:0}
+        .delay-100{animation-delay:.1s}.delay-200{animation-delay:.2s}.delay-300{animation-delay:.3s}.delay-400{animation-delay:.4s}
+        .service-card:hover .service-icon{background-color:#f97316;color:#fff;transform:scale(1.1)}
+        .service-card:hover{box-shadow:0 20px 25px -5px rgb(0 0 0/.1),0 8px 10px -6px rgb(0 0 0/.1);transform:translateY(-4px)}
+        .service-card.featured{border-color:#fdba74;background:linear-gradient(to bottom right,#fff7ed,#fff)}
+        .service-card.featured .featured-badge{display:flex}
+        .gallery-item:hover img{transform:scale(1.05)}
+        ::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:#f5f5f4}::-webkit-scrollbar-thumb{background:#d6d3d1;border-radius:4px}::-webkit-scrollbar-thumb:hover{background:#a8a29e}
+        .whatsapp-float{position:fixed;bottom:24px;right:24px;z-index:999;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(37,211,102,.4);transition:transform .3s,box-shadow .3s}
+        .whatsapp-float:hover{transform:scale(1.1);box-shadow:0 6px 20px rgba(37,211,102,.5)}
+        .mobile-menu{max-height:0;overflow:hidden;transition:max-height .3s ease-out}.mobile-menu.open{max-height:400px}
+    </style>
+</head>
+<body class="bg-[#fafaf9] text-stone-900 antialiased">
+
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-stone-200/60">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="flex items-center justify-between h-16">
+                <a href="#" class="flex items-center gap-2.5">
+                    <div class="w-9 h-9 bg-brand-500 rounded-lg flex items-center justify-center"><span class="iconify text-white text-lg" data-icon="mdi:home-building"></span></div>
+                    <div><span class="font-semibold text-stone-900 text-sm tracking-tight">Sai Builders</span><span class="hidden sm:block text-[10px] text-stone-400 -mt-0.5">Sirkali, Tamilnadu</span></div>
+                </a>
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="#services" class="text-sm text-stone-500 hover:text-stone-900 transition-colors">Services</a>
+                    <a href="#about" class="text-sm text-stone-500 hover:text-stone-900 transition-colors">About</a>
+                    <a href="#projects" class="text-sm text-stone-500 hover:text-stone-900 transition-colors">Projects</a>
+                    <a href="#areas" class="text-sm text-stone-500 hover:text-stone-900 transition-colors">Areas</a>
+                    <a href="#faq" class="text-sm text-stone-500 hover:text-stone-900 transition-colors">FAQ</a>
+                    <a href="#contact" class="bg-stone-900 text-white text-sm font-medium px-4 py-2 rounded-lg hover:bg-stone-800 transition-colors shadow-lg shadow-stone-900/10">Get Quote</a>
+                </div>
+                <button id="menuBtn" class="md:hidden p-2 text-stone-600 hover:text-stone-900" aria-label="Toggle menu"><span class="iconify text-xl" data-icon="mdi:menu" id="menuIcon"></span></button>
+            </div>
+            <div id="mobileMenu" class="mobile-menu md:hidden">
+                <div class="py-3 space-y-1 border-t border-stone-100">
+                    <a href="#services" class="block px-3 py-2 text-sm text-stone-600 hover:text-stone-900 hover:bg-stone-50 rounded-lg transition-colors mobile-link">Services</a>
+                    <a href="#about" class="block px-3 py-2 text-sm text-stone-600 hover:text-stone-900 hover:bg-stone-50 rounded-lg transition-colors mobile-link">About</a>
+                    <a href="#projects" class="block px-3 py-2 text-sm text-stone-600 hover:text-stone-900 hover:bg-stone-50 rounded-lg transition-colors mobile-link">Projects</a>
+                    <a href="#areas" class="block px-3 py-2 text-sm text-stone-600 hover:text-stone-900 hover:bg-stone-50 rounded-lg transition-colors mobile-link">Areas</a>
+                    <a href="#faq" class="block px-3 py-2 text-sm text-stone-600 hover:text-stone-900 hover:bg-stone-50 rounded-lg transition-colors mobile-link">FAQ</a>
+                    <a href="#contact" class="block mx-3 mt-2 bg-stone-900 text-white text-sm font-medium px-4 py-2.5 rounded-lg text-center hover:bg-stone-800 transition-colors mobile-link">Get Free Quote</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-28 pb-16 px-4 sm:px-6 relative overflow-hidden">
+        <div class="absolute top-20 -right-32 w-64 h-64 bg-brand-500/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 -left-32 w-64 h-64 bg-brand-500/5 rounded-full blur-3xl"></div>
+        <div class="max-w-5xl mx-auto">
+            <div class="max-w-3xl">
+                <div class="animate-fade-in-up inline-flex items-center gap-2 bg-white border border-stone-200/60 rounded-full px-3 py-1.5 mb-6 shadow-sm">
+                    <span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span></span>
+                    <span class="text-xs font-medium text-stone-600">Trusted Construction Company in Sirkali, Tamilnadu</span>
+                </div>
+                <h1 class="animate-fade-in-up delay-100 text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight leading-[1.1] text-stone-900 mb-6">Build Your Dream Home with <span class="text-brand-500">Sai Builders</span> in Sirkali</h1>
+                <p class="animate-fade-in-up delay-200 text-base sm:text-lg text-stone-500 leading-relaxed mb-4 max-w-2xl">Expert <strong class="text-stone-700">house construction in Sirkali</strong> at Rs.2,400/sq.ft, building plan approval, government site construction, JCB earthworks at Rs.1,200/hr & water tanker service across Sirkali, Mayiladuthurai & Nagapattinam district.</p>
+                <div class="animate-fade-in-up inline-flex items-center gap-3 bg-gradient-to-r from-brand-50 to-orange-50 border border-brand-200/60 rounded-xl px-4 py-2.5 mb-6">
+                    <div class="w-8 h-8 bg-brand-500 rounded-lg flex items-center justify-center flex-shrink-0"><span class="iconify text-white text-base" data-icon="mdi:truck-cargo-container"></span></div>
+                    <div><div class="text-xs text-stone-500">Ready Mix Concrete — M25 Grade</div><div class="text-sm font-semibold text-stone-900">Rs.7,000 <span class="text-xs font-normal text-stone-500">per m³</span> <span class="text-[10px] bg-brand-500 text-white px-1.5 py-0.5 rounded-full ml-1">BEST PRICE</span></div></div>
+                </div>
+                <div class="animate-fade-in-up delay-300 flex flex-wrap gap-3">
+                    <a href="tel:+919842314242" class="inline-flex items-center gap-2 bg-stone-900 text-white font-medium px-6 py-3 rounded-lg hover:bg-stone-800 transition-colors shadow-lg shadow-stone-900/10"><span class="iconify text-lg" data-icon="mdi:phone"></span>Call Now — 9842314242</a>
+                    <a href="https://wa.me/919842314242?text=Hi%20Sai%20Builders%2C%20I%20need%20construction%20service%20in%20Sirkali" target="_blank" class="inline-flex items-center gap-2 bg-white border border-stone-200 text-stone-700 font-medium px-6 py-3 rounded-lg hover:border-stone-300 hover:bg-stone-50 transition-all shadow-sm"><span class="iconify text-lg text-green-600" data-icon="mdi:whatsapp"></span>WhatsApp Us</a>
+                </div>
+                <div class="animate-fade-in-up delay-400 flex flex-wrap items-center gap-4 mt-8 pt-8 border-t border-stone-200/60">
+                    <div class="flex items-center gap-2">
+                        <div class="flex -space-x-1.5">
+                            <div class="w-7 h-7 rounded-full bg-brand-100 border-2 border-white flex items-center justify-center"><span class="iconify text-brand-600 text-xs" data-icon="mdi:home"></span></div>
+                            <div class="w-7 h-7 rounded-full bg-stone-100 border-2 border-white flex items-center justify-center"><span class="iconify text-stone-600 text-xs" data-icon="mdi:office-building"></span></div>
+                            <div class="w-7 h-7 rounded-full bg-green-100 border-2 border-white flex items-center justify-center"><span class="iconify text-green-600 text-xs" data-icon="mdi:check-decagram"></span></div>
+                        </div>
+                        <span class="text-xs text-stone-500"><strong class="text-stone-700">25+</strong> Projects Completed</span>
+                    </div>
+                    <div class="hidden sm:block w-px h-4 bg-stone-200"></div>
+                    <div class="flex items-center gap-1.5">
+                        <div class="flex gap-0.5"><span class="iconify text-yellow-500 text-sm" data-icon="mdi:star"></span><span class="iconify text-yellow-500 text-sm" data-icon="mdi:star"></span><span class="iconify text-yellow-500 text-sm" data-icon="mdi:star"></span><span class="iconify text-yellow-500 text-sm" data-icon="mdi:star"></span><span class="iconify text-yellow-500 text-sm" data-icon="mdi:star-half-full"></span></div>
+                        <span class="text-xs text-stone-500"><strong class="text-stone-700">4.8</strong> Customer Rating</span>
+                    </div>
+                    <div class="hidden sm:block w-px h-4 bg-stone-200"></div>
+                    <div class="flex items-center gap-1.5"><span class="iconify text-brand-500 text-sm" data-icon="mdi:map-marker"></span><span class="text-xs text-stone-500">Serving <strong class="text-stone-700">Sirkali</strong> & nearby areas</span></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="py-16 px-4 sm:px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-500 bg-brand-50 px-3 py-1 rounded-full mb-4">Our Services</span>
+                <h2 class="text-2xl sm:text-3xl font-medium tracking-tight mb-3">Complete Construction Solutions in Sirkali</h2>
+                <p class="text-sm text-stone-500 max-w-xl mx-auto">From house design to plan approval, JCB earthworks to ready mix concrete supply — we handle everything in Sirkali, Tamilnadu.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-4">
+                <div class="service-card bg-white border border-stone-200/60 rounded-2xl p-6 transition-all duration-300 cursor-default">
+                    <div class="service-icon w-12 h-12 bg-stone-100 rounded-xl flex items-center justify-center mb-4 transition-all duration-300"><span class="iconify text-2xl text-stone-700" data-icon="mdi:home-outline"></span></div>
+                    <h3 class="font-semibold text-stone-900 mb-2">House Construction</h3>
+                    <p class="text-sm text-stone-500 leading-relaxed mb-3">Complete house construction in Sirkali from foundation to finishing at Rs.2,400/sq.ft. Quality materials with professional workmanship.</p>
+                    <div class="bg-stone-900 rounded-lg p-3 mb-3"><div class="text-[10px] text-stone-400 uppercase tracking-wider">Standard Construction</div><div class="flex items-baseline gap-1"><span class="text-xl font-bold text-white">Rs.2,400</span><span class="text-xs text-stone-400">per sq.ft</span></div></div>
+                    <div class="flex flex-wrap gap-1.5"><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">Individual Houses</span><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">Duplex</span><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">Villas</span></div>
+                </div>
+                <div class="service-card bg-white border border-stone-200/60 rounded-2xl p-6 transition-all duration-300 cursor-default">
+                    <div class="service-icon w-12 h-12 bg-stone-100 rounded-xl flex items-center justify-center mb-4 transition-all duration-300"><span class="iconify text-2xl text-stone-700" data-icon="mdi:floor-plan"></span></div>
+                    <h3 class="font-semibold text-stone-900 mb-2">House Design & Plan</h3>
+                    <p class="text-sm text-stone-500 leading-relaxed mb-3">Custom house design and architectural plans as per Vastu and your requirements. Modern elevation designs for homes in Sirkali area.</p>
+                    <div class="flex flex-wrap gap-1.5"><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">Vastu Plans</span><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">3D Elevation</span><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">Custom Design</span></div>
+                </div>
+                <div class="service-card bg-white border border-stone-200/60 rounded-2xl p-6 transition-all duration-300 cursor-default">
+                    <div class="service-icon w-12 h-12 bg-stone-100 rounded-xl flex items-center justify-center mb-4 transition-all duration-300"><span class="iconify text-2xl text-stone-700" data-icon="mdi:stamp"></span></div>
+                    <h3 class="font-semibold text-stone-900 mb-2">Plan Approval</h3>
+                    <p class="text-sm text-stone-500 leading-relaxed mb-3">Hassle-free building plan approval in Sirkali panchayat, municipality and Nagapattinam district. We handle all documentation and follow-up.</p>
+                    <div class="flex flex-wrap gap-1.5"><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">Panchayat</span><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">Municipality</span><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">DTCP</span></div>
+                </div>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="service-card bg-white border border-stone-200/60 rounded-2xl p-6 transition-all duration-300 cursor-default">
+                    <div class="service-icon w-12 h-12 bg-stone-100 rounded-xl flex items-center justify-center mb-4 transition-all duration-300"><span class="iconify text-2xl text-stone-700" data-icon="mdi:domain"></span></div>
+                    <h3 class="font-semibold text-stone-900 mb-2">Government Site Construction</h3>
+                    <p class="text-sm text-stone-500 leading-relaxed mb-3">PMAY houses, panchayat approved constructions, government scheme buildings. Experienced with all government construction norms in Tamilnadu.</p>
+                    <div class="flex flex-wrap gap-1.5"><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">PMAY Houses</span><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">Panchayat Works</span></div>
+                </div>
+                <div class="service-card featured bg-white border border-stone-200/60 rounded-2xl p-6 transition-all duration-300 cursor-default relative">
+                    <div class="featured-badge hidden items-center gap-1 bg-brand-500 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full absolute top-4 right-4"><span class="iconify text-xs" data-icon="mdi:star"></span> Popular</div>
+                    <div class="service-icon w-12 h-12 bg-stone-100 rounded-xl flex items-center justify-center mb-4 transition-all duration-300"><span class="iconify text-2xl text-stone-700" data-icon="mdi:truck-cargo-container"></span></div>
+                    <h3 class="font-semibold text-stone-900 mb-2">Ready Mix Concrete</h3>
+                    <p class="text-sm text-stone-500 leading-relaxed mb-3">Quality RMC delivered directly to your site. Perfect for slabs, columns, beams & footings. No manual mixing needed.</p>
+                    <div class="bg-stone-900 rounded-xl p-4 mb-3"><div class="flex items-end justify-between"><div><div class="text-[10px] text-stone-400 uppercase tracking-wider mb-0.5">M25 Grade</div><div class="flex items-baseline gap-1"><span class="text-2xl font-bold text-white">Rs.7,000</span><span class="text-xs text-stone-400">per m³</span></div></div><div class="text-right"><div class="text-[10px] text-stone-400">Includes</div><div class="text-[10px] text-stone-300">Delivery in Sirkali</div></div></div></div>
+                    <div class="flex flex-wrap gap-1.5"><span class="text-[10px] bg-brand-100 text-brand-700 px-2 py-0.5 rounded-full font-medium">M20 — Rs.6,000/m³</span><span class="text-[10px] bg-brand-100 text-brand-700 px-2 py-0.5 rounded-full font-medium">M30 — Rs.8,000/m³</span><span class="text-[10px] bg-brand-100 text-brand-700 px-2 py-0.5 rounded-full font-medium">Site Delivery</span></div>
+                </div>
+                <div class="service-card bg-white border border-stone-200/60 rounded-2xl p-6 transition-all duration-300 cursor-default">
+                    <div class="service-icon w-12 h-12 bg-stone-100 rounded-xl flex items-center justify-center mb-4 transition-all duration-300"><span class="iconify text-2xl text-stone-700" data-icon="mdi:tractor"></span></div>
+                    <h3 class="font-semibold text-stone-900 mb-2">JCB Works</h3>
+                    <p class="text-sm text-stone-500 leading-relaxed mb-3">JCB rental and earthwork services in Sirkali. Excavation, land leveling, foundation digging, road works and all heavy earth moving jobs.</p>
+                    <div class="bg-stone-900 rounded-lg p-3 mb-3"><div class="text-[10px] text-stone-400 uppercase tracking-wider">Per Hour Rate</div><div class="flex items-baseline gap-1"><span class="text-xl font-bold text-white">Rs.1,200</span><span class="text-xs text-stone-400">per hour</span></div></div>
+                    <div class="flex flex-wrap gap-1.5"><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">Excavation</span><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">Land Leveling</span></div>
+                </div>
+            </div>
+            <div class="mt-4 max-w-md mx-auto sm:max-w-none">
+                <div class="service-card bg-white border border-stone-200/60 rounded-2xl p-6 transition-all duration-300 cursor-default sm:max-w-md sm:mx-auto">
+                    <div class="service-icon w-12 h-12 bg-stone-100 rounded-xl flex items-center justify-center mb-4 transition-all duration-300"><span class="iconify text-2xl text-stone-700" data-icon="mdi:water"></span></div>
+                    <h3 class="font-semibold text-stone-900 mb-2">Water Tanker Service</h3>
+                    <p class="text-sm text-stone-500 leading-relaxed mb-3">Water tanker lorry service in Sirkali for construction sites, functions, and daily needs. Prompt delivery with clean water supply.</p>
+                    <div class="bg-stone-900 rounded-lg p-3 mb-3"><div class="text-[10px] text-stone-400 uppercase tracking-wider">Per Day Rate</div><div class="flex items-baseline gap-1"><span class="text-xl font-bold text-white">Rs.6,000</span><span class="text-xs text-stone-400">per day</span></div></div>
+                    <div class="flex flex-wrap gap-1.5"><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">Construction Water</span><span class="text-[10px] bg-stone-100 text-stone-600 px-2 py-0.5 rounded-full">Immediate Delivery</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="px-4 sm:px-6 pb-8">
+        <div class="max-w-5xl mx-auto">
+            <div class="bg-gradient-to-r from-stone-900 via-stone-800 to-stone-900 rounded-2xl p-6 sm:p-8">
+                <div class="text-center mb-6"><h2 class="text-lg sm:text-xl font-medium text-white mb-1">Ready Mix Concrete Price List — Sirkali</h2><p class="text-xs text-stone-400">All prices include delivery within Sirkali town limits</p></div>
+                <div class="grid sm:grid-cols-3 gap-3 max-w-3xl mx-auto">
+                    <div class="bg-white/5 border border-white/10 rounded-xl p-4 text-center"><div class="text-xs text-stone-400 mb-1">M20 Grade</div><div class="text-lg font-semibold text-white">Rs.6,000</div><div class="text-[10px] text-stone-500">per m³</div></div>
+                    <div class="bg-brand-500/20 border-2 border-brand-500/60 rounded-xl p-4 text-center relative"><div class="absolute -top-2.5 left-1/2 -translate-x-1/2 bg-brand-500 text-white text-[9px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full">Most Popular</div><div class="text-xs text-brand-300 mb-1">M25 Grade</div><div class="text-2xl font-bold text-white">Rs.7,000</div><div class="text-[10px] text-stone-400">per m³</div></div>
+                    <div class="bg-white/5 border border-white/10 rounded-xl p-4 text-center"><div class="text-xs text-stone-400 mb-1">M30 Grade</div><div class="text-lg font-semibold text-white">Rs.8,000</div><div class="text-[10px] text-stone-500">per m³</div></div>
+                </div>
+                <p class="text-center text-[10px] text-stone-500 mt-4">* Prices may vary for deliveries outside Sirkali town. Contact for bulk order discounts.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-16 px-4 sm:px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div class="relative">
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-stone-200"><img src="https://i.ibb.co/DgVvdRGZ/Chat-GPT-Image-Jul-15-2026-03-38-47-PM.png" alt="Sai Builders construction site in Sirkali by R.Thanaraj" class="w-full h-full object-cover" loading="lazy"></div>
+                    <div class="absolute -bottom-4 -right-2 sm:right-4 bg-white rounded-xl p-4 shadow-xl border border-stone-100"><div class="flex items-center gap-3"><div class="w-10 h-10 bg-brand-500 rounded-lg flex items-center justify-center"><span class="iconify text-white text-lg" data-icon="mdi:hard-hat"></span></div><div><div class="text-xl font-semibold text-stone-900">15</div><div class="text-[11px] text-stone-500">Years Experience</div></div></div></div>
+                </div>
+                <div>
+                    <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-500 bg-brand-50 px-3 py-1 rounded-full mb-4">About Us</span>
+                    <h2 class="text-2xl sm:text-3xl font-medium tracking-tight mb-4">Sirkali's Trusted Building Contractors Since 2012</h2>
+                    <p class="text-sm text-stone-500 leading-relaxed mb-4"><strong class="text-stone-700">Sai Builders</strong> is a well-established construction company run by <strong class="text-stone-700">R. Thanaraj</strong>, serving Sirkali and surrounding areas in Nagapattinam district, Tamilnadu. We specialize in residential house construction at Rs.2,400/sq.ft, government-approved building projects, ready mix concrete supply, and heavy machinery services.</p>
+                    <p class="text-sm text-stone-500 leading-relaxed mb-6">With 15 years of experience, our team delivers quality construction at competitive prices. We supply <strong class="text-stone-700">M25 grade RMC at Rs.7,000/m³</strong>, JCB works at Rs.1,200/hour, and water tanker at Rs.6,000/day — the best rates in Sirkali.</p>
+                    <div class="grid grid-cols-3 gap-3">
+                        <div class="bg-stone-50 rounded-xl p-3 text-center"><div class="text-lg font-semibold text-stone-900">25+</div><div class="text-[10px] text-stone-500 uppercase tracking-wide">Projects</div></div>
+                        <div class="bg-stone-50 rounded-xl p-3 text-center"><div class="text-lg font-semibold text-stone-900">20+</div><div class="text-[10px] text-stone-500 uppercase tracking-wide">Happy Clients</div></div>
+                        <div class="bg-stone-50 rounded-xl p-3 text-center"><div class="text-lg font-semibold text-stone-900">8+</div><div class="text-[10px] text-stone-500 uppercase tracking-wide">Towns Served</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-4 sm:px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-500 bg-brand-50 px-3 py-1 rounded-full mb-4">Why Choose Us</span>
+                <h2 class="text-2xl sm:text-3xl font-medium tracking-tight mb-3">Why Sai Builders is the Best Construction Company in Sirkali</h2>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white border border-stone-200/60 rounded-2xl p-5 text-center"><div class="w-10 h-10 bg-green-50 rounded-xl flex items-center justify-center mx-auto mb-3"><span class="iconify text-xl text-green-600" data-icon="mdi:check-circle-outline"></span></div><h3 class="text-sm font-semibold mb-1">Quality Materials</h3><p class="text-xs text-stone-500">Certified cement, steel, and branded materials. RMC batched with precise quality control.</p></div>
+                <div class="bg-white border border-stone-200/60 rounded-2xl p-5 text-center"><div class="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center mx-auto mb-3"><span class="iconify text-xl text-blue-600" data-icon="mdi:currency-inr"></span></div><h3 class="text-sm font-semibold mb-1">Transparent Pricing</h3><p class="text-xs text-stone-500">House Rs.2,400/sq.ft, JCB Rs.1,200/hr, RMC M25 Rs.7,000/m³. No hidden charges.</p></div>
+                <div class="bg-white border border-stone-200/60 rounded-2xl p-5 text-center"><div class="w-10 h-10 bg-purple-50 rounded-xl flex items-center justify-center mx-auto mb-3"><span class="iconify text-xl text-purple-600" data-icon="mdi:clock-fast"></span></div><h3 class="text-sm font-semibold mb-1">On-Time Delivery</h3><p class="text-xs text-stone-500">RMC delivered on schedule. Projects completed within agreed timelines.</p></div>
+                <div class="bg-white border border-stone-200/60 rounded-2xl p-5 text-center"><div class="w-10 h-10 bg-brand-50 rounded-xl flex items-center justify-center mx-auto mb-3"><span class="iconify text-xl text-brand-500" data-icon="mdi:headset"></span></div><h3 class="text-sm font-semibold mb-1">15 Years Trust</h3><p class="text-xs text-stone-500">Since 2012 by R. Thanaraj. One point contact for all construction needs.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-16 px-4 sm:px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-500 bg-brand-50 px-3 py-1 rounded-full mb-4">Our Projects</span>
+                <h2 class="text-2xl sm:text-3xl font-medium tracking-tight mb-3">Recent Construction Projects in Sirkali</h2>
+                <p class="text-sm text-stone-500 max-w-xl mx-auto">Browse our completed house construction, RMC supply and earthwork projects in and around Sirkali.</p>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="gallery-item group relative aspect-[4/3] rounded-xl overflow-hidden bg-stone-200">
+                    <img src="https://i.ibb.co/1YCkj0gV/Chat-GPT-Image-Jul-15-2026-03-40-02-PM.png" alt="Residential house construction in Sirkali by Sai Builders" class="w-full h-full object-cover transition-transform duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4"><div><p class="text-white text-sm font-medium">Residential House</p><p class="text-white/70 text-xs">Sirkali - 1,200 sq.ft</p></div></div>
+                </div>
+                <div class="gallery-item group relative aspect-[4/3] rounded-xl overflow-hidden bg-stone-200">
+                    <img src="https://i.ibb.co/SwVrvF9Z/Chat-GPT-Image-Jul-15-2026-03-44-23-PM.png" alt="Modern villa construction in Sirkali Tamilnadu" class="w-full h-full object-cover transition-transform duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4"><div><p class="text-white text-sm font-medium">Modern Villa</p><p class="text-white/70 text-xs">Near Sirkali - 1,800 sq.ft</p></div></div>
+                </div>
+                <div class="gallery-item group relative aspect-[4/3] rounded-xl overflow-hidden bg-stone-200">
+                    <img src="https://i.ibb.co/ch4J6xCP/Chat-GPT-Image-Jul-15-2026-03-43-42-PM.png" alt="JCB earthwork and excavation in Sirkali by Sai Builders" class="w-full h-full object-cover transition-transform duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4"><div><p class="text-white text-sm font-medium">JCB Earthwork</p><p class="text-white/70 text-xs">Foundation digging - Sirkali</p></div></div>
+                </div>
+                <div class="gallery-item group relative aspect-[4/3] rounded-xl overflow-hidden bg-stone-200">
+                    <img src="https://i.ibb.co/PsCbsr93/Chat-GPT-Image-Jul-15-2026-04-08-11-PM.png" alt="Ready mix concrete RMC delivery Sirkali M25" class="w-full h-full object-cover transition-transform duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4"><div><p class="text-white text-sm font-medium">RMC Supply</p><p class="text-white/70 text-xs">M25 Concrete Delivery - Sirkali</p></div></div>
+                </div>
+                <div class="gallery-item group relative aspect-[4/3] rounded-xl overflow-hidden bg-stone-200">
+                    <img src="https://i.ibb.co/Qj6gzXtL/Whats-App-Image-2026-07-15-at-3-07-52-PM.jpg" alt="Government PMAY house construction Sirkali by Sai Builders" class="w-full h-full object-cover transition-transform duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4"><div><p class="text-white text-sm font-medium">PMAY House</p><p class="text-white/70 text-xs">Government Scheme - Sirkali</p></div></div>
+                </div>
+                <div class="gallery-item group relative aspect-[4/3] rounded-xl overflow-hidden bg-stone-200">
+                    <img src="https://i.ibb.co/zhW95xTv/Chat-GPT-Image-Jul-15-2026-04-06-26-PM.png" alt="Duplex house construction Sirkali by Sai Builders" class="w-full h-full object-cover transition-transform duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4"><div><p class="text-white text-sm font-medium">Duplex House</p><p class="text-white/70 text-xs">2,400 sq.ft - Sirkali</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="areas" class="py-16 px-4 sm:px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-500 bg-brand-50 px-3 py-1 rounded-full mb-4">Service Areas</span>
+                <h2 class="text-2xl sm:text-3xl font-medium tracking-tight mb-3">Areas We Serve Around Sirkali</h2>
+                <p class="text-sm text-stone-500 max-w-xl mx-auto">Construction services, RMC supply, JCB works and water tanker across Nagapattinam and Cuddalore districts.</p>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+                <div class="bg-white border border-stone-200/60 rounded-xl p-4 text-center hover:border-brand-200 hover:bg-brand-50/30 transition-all"><span class="iconify text-brand-500 text-lg mb-1 mx-auto block" data-icon="mdi:map-marker"></span><span class="text-sm font-medium text-stone-700">Sirkali</span></div>
+                <div class="bg-white border border-stone-200/60 rounded-xl p-4 text-center hover:border-brand-200 hover:bg-brand-50/30 transition-all"><span class="iconify text-brand-500 text-lg mb-1 mx-auto block" data-icon="mdi:map-marker"></span><span class="text-sm font-medium text-stone-700">Mayiladuthurai</span></div>
+                <div class="bg-white border border-stone-200/60 rounded-xl p-4 text-center hover:border-brand-200 hover:bg-brand-50/30 transition-all"><span class="iconify text-brand-500 text-lg mb-1 mx-auto block" data-icon="mdi:map-marker"></span><span class="text-sm font-medium text-stone-700">Nagapattinam</span></div>
+                <div class="bg-white border border-stone-200/60 rounded-xl p-4 text-center hover:border-brand-200 hover:bg-brand-50/30 transition-all"><span class="iconify text-brand-500 text-lg mb-1 mx-auto block" data-icon="mdi:map-marker"></span><span class="text-sm font-medium text-stone-700">Chidambaram</span></div>
+                <div class="bg-white border border-stone-200/60 rounded-xl p-4 text-center hover:border-brand-200 hover:bg-brand-50/30 transition-all"><span class="iconify text-brand-500 text-lg mb-1 mx-auto block" data-icon="mdi:map-marker"></span><span class="text-sm font-medium text-stone-700">Kumbakonam</span></div>
+                <div class="bg-white border border-stone-200/60 rounded-xl p-4 text-center hover:border-brand-200 hover:bg-brand-50/30 transition-all"><span class="iconify text-brand-500 text-lg mb-1 mx-auto block" data-icon="mdi:map-marker"></span><span class="text-sm font-medium text-stone-700">Tharangambadi</span></div>
+                <div class="bg-white border border-stone-200/60 rounded-xl p-4 text-center hover:border-brand-200 hover:bg-brand-50/30 transition-all"><span class="iconify text-brand-500 text-lg mb-1 mx-auto block" data-icon="mdi:map-marker"></span><span class="text-sm font-medium text-stone-700">Vaitheeswarankoil</span></div>
+                <div class="bg-white border border-stone-200/60 rounded-xl p-4 text-center hover:border-brand-200 hover:bg-brand-50/30 transition-all"><span class="iconify text-brand-500 text-lg mb-1 mx-auto block" data-icon="mdi:map-marker"></span><span class="text-sm font-medium text-stone-700">Kollidam</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-4 sm:px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-500 bg-brand-50 px-3 py-1 rounded-full mb-4">Our Process</span>
+                <h2 class="text-2xl sm:text-3xl font-medium tracking-tight mb-3">How We Build Your Home in Sirkali</h2>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="relative text-center"><div class="w-10 h-10 bg-brand-500 text-white rounded-full flex items-center justify-center mx-auto mb-3 text-sm font-semibold">1</div><h3 class="text-sm font-semibold mb-1">Free Consultation</h3><p class="text-xs text-stone-500">Discuss requirements, budget, and site details with R. Thanaraj.</p><div class="hidden lg:block absolute top-5 left-[60%] w-[80%] border-t border-dashed border-stone-200"></div></div>
+                <div class="relative text-center"><div class="w-10 h-10 bg-brand-500 text-white rounded-full flex items-center justify-center mx-auto mb-3 text-sm font-semibold">2</div><h3 class="text-sm font-semibold mb-1">Design & Plan</h3><p class="text-xs text-stone-500">House design, elevation, and plan approval from authorities.</p><div class="hidden lg:block absolute top-5 left-[60%] w-[80%] border-t border-dashed border-stone-200"></div></div>
+                <div class="relative text-center"><div class="w-10 h-10 bg-brand-500 text-white rounded-full flex items-center justify-center mx-auto mb-3 text-sm font-semibold">3</div><h3 class="text-sm font-semibold mb-1">Construction & RMC</h3><p class="text-xs text-stone-500">Quality construction with M25 RMC supply at Rs.7,000/m³.</p><div class="hidden lg:block absolute top-5 left-[60%] w-[80%] border-t border-dashed border-stone-200"></div></div>
+                <div class="text-center"><div class="w-10 h-10 bg-brand-500 text-white rounded-full flex items-center justify-center mx-auto mb-3 text-sm font-semibold">4</div><h3 class="text-sm font-semibold mb-1">Handover</h3><p class="text-xs text-stone-500">Complete finishing, quality check and happy handover.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-16 px-4 sm:px-6">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-brand-500 bg-brand-50 px-3 py-1 rounded-full mb-4">FAQ</span>
+                <h2 class="text-2xl sm:text-3xl font-medium tracking-tight mb-3">Frequently Asked Questions</h2>
+            </div>
+            <div class="space-y-3" id="faqContainer">
+                <div class="faq-item bg-white border border-stone-200/60 rounded-xl overflow-hidden"><button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false"><span class="text-sm font-medium text-stone-900 pr-4">What is the cost of house construction per sq.ft in Sirkali?</span><span class="iconify text-stone-400 text-xl flex-shrink-0 transition-transform duration-300" data-icon="mdi:chevron-down"></span></button><div class="faq-content px-5 pb-5 hidden"><p class="text-sm text-stone-500 leading-relaxed">House construction cost in Sirkali by Sai Builders is <strong class="text-stone-700">Rs.2,400 per sq.ft</strong> for standard construction. This includes quality materials, labor, and basic finishes. Using our M25 RMC at Rs.7,000/m³ ensures better strength and durability. Contact us at <strong class="text-stone-700">9842314242</strong> for a free detailed estimate.</p></div></div>
+                <div class="faq-item bg-white border border-stone-200/60 rounded-xl overflow-hidden"><button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false"><span class="text-sm font-medium text-stone-900 pr-4">What is the price of M25 Ready Mix Concrete in Sirkali?</span><span class="iconify text-stone-400 text-xl flex-shrink-0 transition-transform duration-300" data-icon="mdi:chevron-down"></span></button><div class="faq-content px-5 pb-5 hidden"><p class="text-sm text-stone-500 leading-relaxed"><strong class="text-stone-700">M25 grade Ready Mix Concrete is available at Rs.7,000 per cubic meter</strong> from Sai Builders in Sirkali. M20 grade is Rs.6,000/m³ and M30 is Rs.8,000/m³. This price includes delivery within Sirkali town. Bulk orders get special discounts. Contact <strong class="text-stone-700">9842314242</strong> to book.</p></div></div>
+                <div class="faq-item bg-white border border-stone-200/60 rounded-xl overflow-hidden"><button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false"><span class="text-sm font-medium text-stone-900 pr-4">What grades of Ready Mix Concrete are available in Sirkali?</span><span class="iconify text-stone-400 text-xl flex-shrink-0 transition-transform duration-300" data-icon="mdi:chevron-down"></span></button><div class="faq-content px-5 pb-5 hidden"><p class="text-sm text-stone-500 leading-relaxed">Sai Builders supplies <strong class="text-stone-700">M20 at Rs.6,000/m³, M25 at Rs.7,000/m³, and M30 at Rs.8,000/m³</strong> in Sirkali. M25 is the most popular grade for house construction — ideal for slabs, columns, beams, and footings. All grades are delivered in transit mixers.</p></div></div>
+                <div class="faq-item bg-white border border-stone-200/60 rounded-xl overflow-hidden"><button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false"><span class="text-sm font-medium text-stone-900 pr-4">What is the JCB rental rate in Sirkali?</span><span class="iconify text-stone-400 text-xl flex-shrink-0 transition-transform duration-300" data-icon="mdi:chevron-down"></span></button><div class="faq-content px-5 pb-5 hidden"><p class="text-sm text-stone-500 leading-relaxed"><strong class="text-stone-700">JCB rental rate in Sirkali is Rs.1,200 per hour</strong> from Sai Builders. Full day rates are also available. We handle excavation, land leveling, foundation digging, road works, and loading. Call <strong class="text-stone-700">9842314242</strong> for availability.</p></div></div>
+                <div class="faq-item bg-white border border-stone-200/60 rounded-xl overflow-hidden"><button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false"><span class="text-sm font-medium text-stone-900 pr-4">What is the water tanker charge in Sirkali?</span><span class="iconify text-stone-400 text-xl flex-shrink-0 transition-transform duration-300" data-icon="mdi:chevron-down"></span></button><div class="faq-content px-5 pb-5 hidden"><p class="text-sm text-stone-500 leading-relaxed"><strong class="text-stone-700">Water tanker lorry service in Sirkali is Rs.6,000 per day</strong> from Sai Builders. Suitable for construction sites, agricultural needs, and bulk water requirements. Contact <strong class="text-stone-700">9842314242</strong> for booking.</p></div></div>
+                <div class="faq-item bg-white border border-stone-200/60 rounded-xl overflow-hidden"><button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false"><span class="text-sm font-medium text-stone-900 pr-4">How long does plan approval take in Sirkali?</span><span class="iconify text-stone-400 text-xl flex-shrink-0 transition-transform duration-300" data-icon="mdi:chevron-down"></span></button><div class="faq-content px-5 pb-5 hidden"><p class="text-sm text-stone-500 leading-relaxed">Plan approval in Sirkali panchayat usually takes 15 to 45 days. Sai Builders handles the entire process — preparing the architectural drawing, submitting the application, and following up regularly until approval is obtained.</p></div></div>
+                <div class="faq-item bg-white border border-stone-200/60 rounded-xl overflow-hidden"><button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false"><span class="text-sm font-medium text-stone-900 pr-4">Do you construct PMAY / government scheme houses?</span><span class="iconify text-stone-400 text-xl flex-shrink-0 transition-transform duration-300" data-icon="mdi:chevron-down"></span></button><div class="faq-content px-5 pb-5 hidden"><p class="text-sm text-stone-500 leading-relaxed">Yes, Sai Builders has extensive experience in constructing government-approved houses under PMAY (Pradhan Mantri Awas Yojana) and other state government housing schemes in Sirkali and Nagapattinam district.</p></div></div>
+                <div class="faq-item bg-white border border-stone-200/60 rounded-xl overflow-hidden"><button class="faq-toggle w-full flex items-center justify-between p-5 text-left" aria-expanded="false"><span class="text-sm font-medium text-stone-900 pr-4">How many months to complete a house in Sirkali?</span><span class="iconify text-stone-400 text-xl flex-shrink-0 transition-transform duration-300" data-icon="mdi:chevron-down"></span></button><div class="faq-content px-5 pb-5 hidden"><p class="text-sm text-stone-500 leading-relaxed">A typical 1,000-1,200 sq.ft house in Sirkali takes about 4 to 6 months at Rs.2,400/sq.ft. Using RMC supply can speed up the process. Larger houses may take 8-12 months. Sai Builders provides a clear timeline before starting.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-16 px-4 sm:px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="bg-stone-900 rounded-3xl p-8 sm:p-12 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-brand-500/10 rounded-full blur-3xl"></div>
+                <div class="absolute bottom-0 left-0 w-48 h-48 bg-brand-500/5 rounded-full blur-3xl"></div>
+                <div class="relative grid md:grid-cols-2 gap-10">
+                    <div>
+                        <h2 class="text-2xl sm:text-3xl font-medium tracking-tight text-white mb-4">Ready to Build? Order RMC or Get a Free Quote</h2>
+                        <p class="text-sm text-stone-400 leading-relaxed mb-6">Whether you need M25 RMC at Rs.7,000/m³, house construction at Rs.2,400/sq.ft, JCB at Rs.1,200/hr, or water tanker at Rs.6,000/day — call us now.</p>
+                        <div class="space-y-4">
+                            <a href="tel:+919842314242" class="flex items-center gap-3 text-stone-300 hover:text-white transition-colors group"><div class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center group-hover:bg-brand-500/30 transition-colors"><span class="iconify text-lg" data-icon="mdi:phone"></span></div><div><div class="text-xs text-stone-500">Primary Number</div><div class="text-sm font-medium">9842314242</div></div></a>
+                            <a href="tel:+919942427999" class="flex items-center gap-3 text-stone-300 hover:text-white transition-colors group"><div class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center group-hover:bg-brand-500/30 transition-colors"><span class="iconify text-lg" data-icon="mdi:phone"></span></div><div><div class="text-xs text-stone-500">Alternate Number</div><div class="text-sm font-medium">9942427999</div></div></a>
+                            <a href="https://wa.me/919842314242?text=Hi%20Sai%20Builders%2C%20I%20need%20construction%20service%20in%20Sirkali" target="_blank" class="flex items-center gap-3 text-stone-300 hover:text-white transition-colors group"><div class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center group-hover:bg-green-500/30 transition-colors"><span class="iconify text-lg" data-icon="mdi:whatsapp"></span></div><div><div class="text-xs text-stone-500">WhatsApp</div><div class="text-sm font-medium">9842314242</div></div></a>
+                            <div class="flex items-center gap-3 text-stone-300"><div class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center"><span class="iconify text-lg" data-icon="mdi:map-marker"></span></div><div><div class="text-xs text-stone-500">Location</div><div class="text-sm font-medium">R.Thanaraj, Near NGO, Main Road, Thenpathy, Sirkali - 609110</div></div></div>
+                        </div>
+                    </div>
+                    <div>
+                        <form id="contactForm" class="space-y-4">
+                            <div><input type="text" id="name" placeholder="Your Name" required class="w-full bg-white/10 border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-stone-500 focus:outline-none focus:border-brand-500/50 focus:ring-1 focus:ring-brand-500/30 transition-colors"></div>
+                            <div><input type="tel" id="phone" placeholder="Phone Number" required class="w-full bg-white/10 border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-stone-500 focus:outline-none focus:border-brand-500/50 focus:ring-1 focus:ring-brand-500/30 transition-colors"></div>
+                            <div><select id="service" required class="w-full bg-white/10 border border-white/10 rounded-lg px-4 py-3 text-sm text-stone-400 focus:outline-none focus:border-brand-500/50 focus:ring-1 focus:ring-brand-500/30 transition-colors appearance-none cursor-pointer"><option value="" class="bg-stone-900">Select Service</option><option value="house-construction" class="bg-stone-900">House Construction — Rs.2,400/sq.ft</option><option value="house-design" class="bg-stone-900">House Design & Plan</option><option value="plan-approval" class="bg-stone-900">Plan Approval</option><option value="government-site" class="bg-stone-900">Government Site Construction</option><option value="rmc-m25" class="bg-stone-900">RMC M25 — Rs.7,000/m³</option><option value="rmc-m20" class="bg-stone-900">RMC M20 — Rs.6,000/m³</option><option value="rmc-m30" class="bg-stone-900">RMC M30 — Rs.8,000/m³</option><option value="jcb-works" class="bg-stone-900">JCB Works — Rs.1,200/hr</option><option value="water-tanker" class="bg-stone-900">Water Tanker — Rs.6,000/day</option><option value="other" class="bg-stone-900">Other</option></select></div>
+                            <div><textarea id="message" rows="3" placeholder="E.g., Need 5m³ M25 RMC tomorrow at my site in Sirkali..." class="w-full bg-white/10 border border-white/10 rounded-lg px-4 py-3 text-sm text-white placeholder-stone-500 focus:outline-none focus:border-brand-500/50 focus:ring-1 focus:ring-brand-500/30 transition-colors resize-none"></textarea></div>
+                            <button type="submit" class="w-full bg-brand-500 text-white font-medium py-3 rounded-lg hover:bg-brand-600 transition-colors shadow-lg shadow-brand-500/25 flex items-center justify-center gap-2"><span class="iconify text-lg" data-icon="mdi:send"></span>Send Enquiry via WhatsApp</button>
+                            <div id="formMessage" class="hidden text-center text-sm py-2 rounded-lg"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-8 px-4 sm:px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="bg-white border border-stone-200/60 rounded-2xl p-6 sm:p-8">
+                <h2 class="text-xl font-medium tracking-tight mb-4">Sai Builders Sirkali — Construction & RMC Services by R. Thanaraj</h2>
+                <div class="text-sm text-stone-500 leading-relaxed space-y-3">
+                    <p><strong class="text-stone-700">Sai Builders</strong> is a leading construction company in <strong class="text-stone-700">Sirkali (Sirkazhi), Tamilnadu</strong>, owned and operated by <strong class="text-stone-700">R. Thanaraj</strong> from Near NGO, Main Road, Thenpathy, Sirkali - 609110. With 15 years of experience since 2012, we have completed 25+ construction projects across Nagapattinam district.</p>
+                    <p>Our <strong class="text-stone-700">house construction service in Sirkali</strong> is offered at <strong class="text-stone-700">Rs.2,400 per sq.ft</strong> for standard construction covering site inspection, soil testing, architectural design, structural planning, foundation work, masonry, plumbing, electrical wiring, to final painting and handover.</p>
+                    <p><strong class="text-stone-700">Ready Mix Concrete (RMC) supply in Sirkali</strong> — M20 at Rs.6,000/m³, M25 at Rs.7,000/m³, and M30 at Rs.8,000/m³ delivered directly to your construction site. Batched with quality-controlled materials using branded cement, graded aggregates, and admixtures. Transit mixer delivery for slab casting, column pouring, beam work, and footing construction.</p>
+                    <p><strong class="text-stone-700">JCB earthwork services in Sirkali</strong> at <strong class="text-stone-700">Rs.1,200 per hour</strong> — excavation, land leveling, trench digging, foundation digging, and road construction. <strong class="text-stone-700">Water tanker service</strong> at <strong class="text-stone-700">Rs.6,000 per day</strong> for construction sites and bulk water needs.</p>
+                    <p>We also specialize in <strong class="text-stone-700">building plan approval in Sirkali</strong> panchayat and Nagapattinam municipality, and <strong class="text-stone-700">government site construction</strong> including PMAY houses and Tamilnadu Green House Scheme projects.</p>
+                    <p>Service areas: <strong class="text-stone-700">Sirkali, Mayiladuthurai, Nagapattinam, Chidambaram, Kumbakonam, Tharangambadi, Vaitheeswarankoil, Kollidam, Sembanarkoil, Poompuhar, Kuttalam</strong>. Contact <strong class="text-stone-700">9842314242</strong> or <strong class="text-stone-700">9942427999</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-stone-200/60 py-12 px-4 sm:px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+                <div class="lg:col-span-2">
+                    <div class="flex items-center gap-2.5 mb-3"><div class="w-8 h-8 bg-brand-500 rounded-lg flex items-center justify-center"><span class="iconify text-white text-sm" data-icon="mdi:home-building"></span></div><span class="font-semibold text-stone-900">Sai Builders</span></div>
+                    <p class="text-xs text-stone-500 leading-relaxed mb-2 max-w-sm">Construction company in Sirkali by R. Thanaraj — house construction at Rs.2,400/sq.ft, RMC M25 at Rs.7,000/m³, JCB at Rs.1,200/hr & water tanker at Rs.6,000/day.</p>
+                    <p class="text-xs text-stone-400 mb-1">📍 R.Thanaraj, Near NGO, Main Road, Thenpathy</p>
+                    <p class="text-xs text-stone-400">📞 9842314242 / 9942427999</p>
+                </div>
+                <div>
+                    <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-400 mb-3">Quick Links</h4>
+                    <ul class="space-y-2"><li><a href="#services" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">Our Services</a></li><li><a href="#about" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">About Us</a></li><li><a href="#projects" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">Projects</a></li><li><a href="#faq" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">FAQ</a></li><li><a href="#contact" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">Contact Us</a></li></ul>
+                </div>
+                <div>
+                    <h4 class="text-xs font-semibold uppercase tracking-wider text-stone-400 mb-3">Services & Rates</h4>
+                    <ul class="space-y-2"><li><span class="text-xs text-stone-500">House — Rs.2,400/sq.ft</span></li><li><span class="text-xs text-stone-500">RMC M25 — Rs.7,000/m³</span></li><li><span class="text-xs text-stone-500">RMC M20 — Rs.6,000/m³</span></li><li><span class="text-xs text-stone-500">RMC M30 — Rs.8,000/m³</span></li><li><span class="text-xs text-stone-500">JCB — Rs.1,200/hr</span></li><li><span class="text-xs text-stone-500">Water Tanker — Rs.6,000/day</span></li></ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-stone-200/60 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p class="text-xs text-stone-400">© 2025 Sai Builders, Sirkali. All rights reserved.</p>
+                <p class="text-[10px] text-stone-300">House Rs.2400/sq.ft | RMC M25 Rs.7000/m³ | JCB Rs.1200/hr | Water Tanker Rs.6000/day — Sirkali, Tamilnadu</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919842314242?text=Hi%20Sai%20Builders%2C%20I%20need%20construction%20service%20in%20Sirkali" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp"><span class="iconify text-white text-3xl" data-icon="mdi:whatsapp"></span></a>
+
+    <script>
+        const menuBtn=document.getElementById('menuBtn'),mobileMenu=document.getElementById('mobileMenu'),menuIcon=document.getElementById('menuIcon');let menuOpen=false;
+        menuBtn.addEventListener('click',()=>{menuOpen=!menuOpen;mobileMenu.classList.toggle('open');menuIcon.setAttribute('data-icon',menuOpen?'mdi:close':'mdi:menu')});
+        document.querySelectorAll('.mobile-link').forEach(l=>{l.addEventListener('click',()=>{menuOpen=false;mobileMenu.classList.remove('open');menuIcon.setAttribute('data-icon','mdi:menu')})});
+        document.querySelectorAll('.faq-toggle').forEach(b=>{b.addEventListener('click',()=>{const i=b.parentElement,c=i.querySelector('.faq-content'),ic=b.querySelector('.iconify'),o=b.getAttribute('aria-expanded')==='true';document.querySelectorAll('.faq-toggle').forEach(ob=>{if(ob!==b){ob.setAttribute('aria-expanded','false');ob.parentElement.querySelector('.faq-content').classList.add('hidden');ob.querySelector('.iconify').style.transform='rotate(0deg)'}});b.setAttribute('aria-expanded',!o);c.classList.toggle('hidden');ic.style.transform=o?'rotate(0deg)':'rotate(180deg)'})});
+        document.getElementById('contactForm').addEventListener('submit',function(e){e.preventDefault();const n=document.getElementById('name').value.trim(),p=document.getElementById('phone').value.trim(),s=document.getElementById('service').value,m=document.getElementById('message').value.trim(),f=document.getElementById('formMessage');if(!n||!p||!s){f.className='text-center text-sm py-2 rounded-lg bg-red-500/20 text-red-300';f.textContent='Please fill in all required fields.';f.classList.remove('hidden');setTimeout(()=>f.classList.add('hidden'),3000);return}let w=`Hi Sai Builders, I'm ${n}.%0APhone: ${p}%0AService: ${s}%0A`;if(m)w+=`Message: ${m}`;f.className='text-center text-sm py-2 rounded-lg bg-green-500/20 text-green-300';f.textContent='Opening WhatsApp...';f.classList.remove('hidden');setTimeout(()=>{window.open(`https://wa.me/919842314242?text=${w}`,'_blank');f.classList.add('hidden');this.reset()},800)});
+        const obs=new IntersectionObserver(e=>{e.forEach(en=>{if(en.isIntersecting){en.target.classList.add('animate-fade-in-up');obs.unobserve(en.target)}})},{threshold:.1,rootMargin:'0px 0px -50px 0px'});
+        document.querySelectorAll('.service-card,.gallery-item,.faq-item').forEach(el=>{el.style.opacity='0';obs.observe(el)});
+        const nav=document.querySelector('nav');window.addEventListener('scroll',()=>{nav.classList.toggle('shadow-sm',window.scrollY>10)});
+    </script>
+</body>
+</html>
